@@ -8,7 +8,7 @@
 
 [[ Defining Rules | Defining Rules ]]
 
-    [[ Raw ESH API | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#raw-esh-automation-api ]]
+  [[ Raw ESH API | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#raw-esh-automation-api ]]
 
 [[ Event Object Attributes | Event Object Attributes ]]
 
