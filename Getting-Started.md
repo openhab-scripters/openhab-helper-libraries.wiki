@@ -1,5 +1,4 @@
 ### Quick Start Guide
-<ul>
 
 - Since JSR223 is still under development, it is best to use a current testing or snapshot release of openHAB. 
 More importantly, there are breaking changes in the API, so at least OH snapshot 1319 or milestone M3 are required to use these modules.
@@ -26,8 +25,6 @@ More importantly, there are breaking changes in the API, so at least OH snapshot
 - Ask questions on the [openHAB forum](https://community.openhab.org/tags/jsr223) and tag posts with `jsr223`. Report issues [here](https://github.com/OH-Jython-Scripters/openhab2-jython/issues).
 
 Some directions specifically for Docker are available at [Docker.md](Docker.md)
-
-</ul>
 
 ### Applications
 <ul>
