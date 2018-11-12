@@ -25,7 +25,7 @@ ir.getItem("My_Item")
 ```python
 ir.getItem("My_Item").state
 ```
-<ul> 
+<ul>
 
 or...
 </ul>
