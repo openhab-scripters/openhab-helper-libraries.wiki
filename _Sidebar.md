@@ -1,4 +1,8 @@
 ### [[ Getting Started | Getting Started ]]
+* ### [[ Quick Start Guide | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Getting-Started#quick-start-guide ]]
+* ### [[ Applications | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Getting-Started#applications ]]
+* ### [[ Jython Scripts and Modules | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Getting-Started#jython-scripts-and-modules ]]
+* ### [[ File Locations | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Getting-Started#file-locations ]]
 ### [[ Jython Modules | Jython Modules ]]
 ### [[ Component Scripts | Component Scripts ]]
 ### [[ Example Jython Scripts | Example Jython Scripts ]]
