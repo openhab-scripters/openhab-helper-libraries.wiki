@@ -1,1 +1,1 @@
-#getting-started
+[Getting Started](#getting-started)
