@@ -118,4 +118,3 @@ def testFunction(event):
 Notice there is no explicit preset import, and the generated rule is registered automatically with the `HandlerRegistry`. 
 
 </ul>
-</ul>
