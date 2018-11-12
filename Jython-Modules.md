@@ -4,7 +4,6 @@ The following are some initial experiments in that direction.
 In order to use them, these modules will need to be copied to a subdirectory of `/automation/lib/python/`.
 
 #### Modifying Modules
-<ul>
 
 Changes to a module will not take effect until all other modules and scripts that have imported it have been reloaded. 
 Restarting OH will remedy this, but another option is to use the reload() function:
@@ -28,4 +27,3 @@ import openhab.triggers
 reload(openhab.triggers)
 from openhab.triggers import when
 ```
-</ul>
