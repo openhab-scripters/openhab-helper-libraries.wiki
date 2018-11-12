@@ -1,1 +1,1 @@
-[Getting Started](#getting-started)
+[Getting Started](#But-How-Do-I...-%3F)
