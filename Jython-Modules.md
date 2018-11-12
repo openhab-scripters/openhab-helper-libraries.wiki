@@ -1,3 +1,6 @@
+## [Jython Modules](/automation/lib/python/openhab/README.md)
+<ul>
+
 One of the benefits of Jython over the openHAB Xtext scripts is that you can use the full power of Python packages 
 and modules to structure your code into reusable components. 
 The following are some initial experiments in that direction.
@@ -28,15 +31,4 @@ import openhab.triggers
 reload(openhab.triggers)
 from openhab.triggers import when
 ```
-</ul>
-
-#### Custom Modules
-<ul>
-
-Custom modules and packages can also be added into `/automation/lib/python/`. Modules do not have the same scope as scripts, but this can be remedied by importing `scope` from the `jsr223` module. This will allow for things like accessing the itemRegistry:
-```
-from openhab.jsr223 import scope
-scope.itemRegistry.getItem("MyItem")
-```
-
 </ul>
