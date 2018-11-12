@@ -10,7 +10,7 @@
 
 * [[ Raw ESH API | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#raw-esh-automation-api ]]
 * [[ Using Jython Extensions | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#using-jython-extensions ]]
-**  [[ Rule and Trigger Decorators | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#rule-and-trigger-decorators ]]
+* [[ Rule and Trigger Decorators | https://github.com/OH-Jython-Scripters/openhab2-jython/wiki/Defining-Rules#rule-and-trigger-decorators ]]
 
 [[ Event Object Attributes | Event Object Attributes ]]
 
